@@ -1,0 +1,4 @@
+Proszę napisać program, który zademonstruje kategorie wyrażeń używając
+operatorów adresowania (`&`) i wyłuskania (`*`).  Kiedy to możliwe,
+proszę wziąć pod uwagę konwersję kategorii, inicjalizację referencji i
+przeciążenia funkcji.
