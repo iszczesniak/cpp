@@ -55,7 +55,7 @@ int main()
   // rvalue of &i to the expected lvalue.
   // int * & r2 = &i; // Error.
   // We can't assign to an rvalue.
-  &i = nullptr;
+  // &i = nullptr;
 
   // The * operator expects an rvalue.
   *static_cast<int *>(0);
