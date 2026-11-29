@@ -18,12 +18,12 @@ int roo()
 
 void foo(int &)
 {
-  std::cout << __PRETTY_FUNCTION__ << '\n';
+  std::cout << "lvalue" << '\n';
 }
 
 void foo(int &&)
 {
-  std::cout << __PRETTY_FUNCTION__ << '\n';
+  std::cout << "rvalue" << '\n';
 }
 
 struct A

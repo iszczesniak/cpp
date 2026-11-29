@@ -5,12 +5,12 @@ using namespace std;
 
 void foo(int &)
 {
-  cout << __PRETTY_FUNCTION__ << endl;
+  cout << "lvalue" << endl;
 }
 
 void foo(int &&)
 {
-  cout << __PRETTY_FUNCTION__ << endl;
+  cout << "rvalue" << endl;
 }
 
 string &operator++(std::string &s)
