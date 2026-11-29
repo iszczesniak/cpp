@@ -1,0 +1,3 @@
+Proszę napisać program, który zademonstruje kategorie wartości wyrażej
+z użyciem operatorów `++` dla typów podstawowych i użytkownika.  Warto
+użyć referencji i przeciążeń funkcji.
