@@ -229,8 +229,8 @@ Typy iteratorów mogą być definiowane przez programistę, czyli
 programista może zaimplementować swój typ kontenera i typ jego
 iteratora.  Iteratory są obudowanymi wskaźnikami, których operatory
 implementują wymaganą funkcjonalność.  Na przykład, jeżeli w
-przykładzie wyżej zamienimy tablicę języka C z `std::deque`, to reszta
-kodu pozostaje bez zmian:
+przykładzie wyżej zamienimy tablicę języka C na `std::deque`, to
+reszta kodu pozostaje bez zmian:
 
 ```cpp
 {% include_relative iterator_intro.cc %}
