@@ -53,14 +53,12 @@ int main()
 
   cout << "-------------------------------------------------\n";
   
-  // A temporary object is not moved but copied.  I don't know why.
   list<A> la, lb{A("L1")};
   cout << "Moving a container touches no element.\n";
   la = std::move(lb);
 
   cout << "-------------------------------------------------\n";
 
-  // A temporary object is not moved but copied.  I don't know why.
   set<A> sa, sb{A("S1")};
   cout << "Moving a container touches no element.\n";
   sa = std::move(sb);
