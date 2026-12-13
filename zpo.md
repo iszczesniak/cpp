@@ -115,7 +115,7 @@ końcową jest ocena niedostateczna.
 * 25 października: references, move
 * 29 listopada: sprawdzian, callable, containers
 * 13 grudnia: sprawdzian, containers, unique_ptr
-* 20 grudnia: shared_ptr_, weak_ptr, sprawdzian
+* 20 grudnia: shared_ptr, weak_ptr, sprawdzian
 * 10 stycznia: pytania i odpowiedzi, sprawdzian
 
 ## Godziny
