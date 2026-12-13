@@ -4,7 +4,7 @@ title: std::unique_ptr
 
 # Introduction
 
-Pointers are indispensible.  Pointers:
+Pointers are indispensable.  Pointers:
 
 * point to memory locations, usually dynamically-allocated,
 
