@@ -29,7 +29,7 @@ struct A
   A(A &&a): m_id(std::move(a.m_id))
   {
     m_id += "-moved";
-    cout << "copy-ctor: " << m_id << '\n';
+    cout << "move-ctor: " << m_id << '\n';
   }
 
   A& operator = (const A &a) = delete;
