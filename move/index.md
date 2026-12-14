@@ -280,28 +280,36 @@ deleted with `= delete`, like this:
 
 ### Rules for special member functions
 
+These rules ensure the seamless integration of the move semantics into
+the legacy and modern code, yet maintaining the backward
+compatibility.  A type that does not manage its resources in some
+unusual way (a defined in special members), will have the copy and
+move semantics implemented by default.
+
 All special member functions are implicitly defaulted (if they are
-needed), unless one of the following rules applies:
+needed), unless the following rules apply:
 
 * *the same old rule*: the default constructor will be **undeclared**,
   if any other constructor is **explicitly declared**,
 
-* *the backward compatibility rule*: the move members will be
-  **undeclared** (so that overload resolution does not consider them),
-  if the copy members or the destructor are **explicitly declared**:
-  the legacy code continues to work the old way because the default
-  implementation of move semantics (i.e., the move members) will not
-  be stuffed in,
+* *the rule for the legacy code*,
 
-* *the rule for the new code*: the copy members will be **implicitly
-  deleted** (so that overload resolution considers them), if a move
-  member is **explicitly declared**: a programmer would have to
-  declare the copy members, if they are required.
+* *the rule for the modern code*.
 
-These rules ensure the seamless integration of the move semantics into
-the legacy and modern code.  A type that does not manage its resources
-in some unusual way (it's about the special members), will have the
-copy and move semantics implemented by default.
+#### The rule for the legacy code
+
+The move members will be **undeclared** (so that overload resolution
+does not consider them), if the copy members or the destructor are
+**explicitly declared**: the legacy code continues to work the old way
+because the default implementation of move semantics (i.e., the move
+members) will not be stuffed in.
+
+#### The rule for the modern code
+
+The copy members will be **implicitly deleted** (so that overload
+resolution considers them), if a move member is **explicitly
+declared**: a programmer would have to declare the copy members, if
+they are required.
 
 ## Move-only types
 
