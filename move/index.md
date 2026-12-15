@@ -302,16 +302,15 @@ The legacy code should work as expected (i.e., the old way) with a
 modern compiler.  In legacy code, since there was no move semantics
 back then, only the copy semantics could have been implemented with
 the special copy members or a destructor (that had been implicitly
-defaulted when undeclared by the user).
+defaulted when not explicitly declared).
 
 Explicit declaration of the copy special members or a destructor is a
 hint that the type manages its resources on its own (without relying
-on the default implementation), and so the move semantics should not
-be implicitly defaulted, i.e., it should either be undeclared or
-implicitly deleted.  However, if it was implicitly deleted, then
-overload resolution would choose the special move functions for
-rvalues, which would result in a compilation error, and so the only
-choice is to leave the special move functions undeclared.
+on the default implementation), and so the special move functions
+should not be implicitly defaulted, i.e., they should either be left
+undeclared or implicitly deleted.  If they were deleted, then overload
+resolution would choose them for rvalues that would result in a
+compilation error, and so the only choice is to leave them undeclared.
 
 The move members will be **undeclared** (so that overload resolution
 does not consider them), if the copy members or the destructor are
