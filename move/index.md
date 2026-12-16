@@ -312,9 +312,9 @@ undeclared or implicitly deleted.  If they were deleted, then overload
 resolution would choose them for rvalues that would result in a
 compilation error, and so the only choice is to leave them undeclared.
 
-The move members will be **undeclared** (so that overload resolution
+*The move members will be **undeclared** (so that overload resolution
 does not consider them), if the copy members or the destructor are
-**explicitly declared**.
+**explicitly declared**.*
 
 #### The rule for the modern code
 
